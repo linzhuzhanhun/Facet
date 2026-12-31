@@ -1,0 +1,4 @@
+LIBRARY FacetThumb
+EXPORTS
+ DllGetClassObject
+ DllCanUnloadNow

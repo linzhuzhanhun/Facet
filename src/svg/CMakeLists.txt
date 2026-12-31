@@ -1,0 +1,13 @@
+find_package(EXPAT REQUIRED)
+find_path(FACET_CAIRO_INCLUDE cairo.h PATH_SUFFIXES cairo REQUIRED)
+find_library(FACET_CAIRO_LIBRARY NAMES cairo cairo-2 REQUIRED)
+add_library(facet_svg STATIC parse.cpp path.cpp render.cpp)
+target_include_directories(facet_svg PRIVATE "${FACET_CAIRO_INCLUDE}")
+target_link_libraries(facet_svg PRIVATE EXPAT::EXPAT "${FACET_CAIRO_LIBRARY}")
+if(TARGET Facet)
+  target_link_libraries(Facet PRIVATE facet_svg)
+  target_compile_definitions(Facet PRIVATE FACET_SVG=1)
+endif()
+add_executable(check_svg test.cpp)
+target_link_libraries(check_svg PRIVATE facet_svg)
+# External fixtures omitted: svg

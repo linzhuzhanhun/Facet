@@ -1,0 +1,138 @@
+; FBX 7.4.0 project file
+FBXHeaderExtension: {
+ FBXHeaderVersion: 1003
+ FBXVersion: 7400
+}
+GlobalSettings: {
+ Properties70: {
+  P: "UpAxis", "int", "Integer", "",1
+  P: "UpAxisSign", "int", "Integer", "",1
+  P: "FrontAxis", "int", "Integer", "",2
+  P: "FrontAxisSign", "int", "Integer", "",1
+  P: "CoordAxis", "int", "Integer", "",0
+  P: "CoordAxisSign", "int", "Integer", "",1
+  P: "UnitScaleFactor", "double", "Number", "",1
+ }
+}
+Objects: {
+ Geometry: 1, "Geometry::House", "Mesh" {
+  Vertices: *30 {
+   a: -90,0,60,90,0,60,90,120,60,0,200,60,-90,120,60,-90,0,-60,90,0,-60,90,120,-60,0,200,-60,-90,120,-60
+  }
+  LayerElementUV: 0 {
+   Version: 101
+   Name: "UV0"
+   MappingInformationType: "ByPolygonVertex"
+   ReferenceInformationType: "IndexToDirect"
+   UV: *60 {
+    a: 0.035,0.520,0.455,0.520,0.455,0.800,0.245,0.980,0.035,0.800,0.525,0.800,0.735,0.980,0.945,0.800,0.945,0.520,0.525,0.520,0.030,0.030,0.310,0.030,0.310,0.220,0.030,0.220,0.350,0.030,0.630,0.030,0.630,0.220,0.350,0.220,0.670,0.030,0.950,0.030,0.950,0.220,0.670,0.220,0.030,0.270,0.310,0.270,0.310,0.460,0.030,0.460,0.350,0.270,0.630,0.270,0.630,0.460,0.350,0.460
+   }
+   UVIndex: *30 {
+    a: 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29
+   }
+  }
+  LayerElementColor: 0 {
+   Version: 101
+   Name: "Paint"
+   MappingInformationType: "ByVertice"
+   ReferenceInformationType: "Direct"
+   Colors: *40 {
+    a: 1,0,0,1,0,1,0,1,0,0,1,0.3,1,1,0,1,1,0,1,0.5,1,0,0,1,0,1,0,1,0,0,1,0.3,1,1,0,1,1,0,1,0.5
+   }
+  }
+  LayerElementMaterial: 0 {
+   Version: 101
+   Name: ""
+   MappingInformationType: "ByPolygon"
+   ReferenceInformationType: "IndexToDirect"
+   Materials: *7 {
+    a: 0,0,0,0,1,1,0
+   }
+  }
+  Layer: 0 {
+   LayerElement: {
+    Type: "LayerElementMaterial"
+    TypedIndex: 0
+   }
+   Version: 100
+   LayerElement: {
+    Type: "LayerElementUV"
+    TypedIndex: 0
+   }
+   LayerElement: {
+    Type: "LayerElementColor"
+    TypedIndex: 0
+   }
+  }
+  PolygonVertexIndex: *30 {
+   a: 0,1,2,3,-5,9,8,7,6,-6,0,5,6,-2,1,6,7,-3,2,7,8,-4,3,8,9,-5,4,9,5,-1
+  }
+ }
+ Model: 2, "Model::House", "Mesh" {
+  Version: 232
+ }
+ Material: 3, "Material::Clay", "" {
+  Properties70: {
+   P: "DiffuseColor", "Color", "", "A",1,1,1
+  }
+  ShadingModel: "phong"
+ }
+ Material: 8, "Material::Roof", "" {
+  ShadingModel: "phong"
+ }
+ Texture: 10, "Texture::Map10", "" {
+  Type: "TextureVideoClip"
+  FileName: "wall.jpg"
+  RelativeFilename: "wall.jpg"
+ }
+ Texture: 11, "Texture::Map11", "" {
+  Type: "TextureVideoClip"
+  FileName: "roof.bmp"
+  RelativeFilename: "roof.bmp"
+ }
+ Texture: 12, "Texture::Map12", "" {
+  Type: "TextureVideoClip"
+  FileName: "normal.tga"
+  RelativeFilename: "normal.tga"
+ }
+ Texture: 13, "Texture::Map13", "" {
+  Type: "TextureVideoClip"
+  FileName: "参数.png"
+  RelativeFilename: "参数.png"
+ }
+ Texture: 14, "Texture::Map14", "" {
+  Type: "TextureVideoClip"
+  FileName: "glow.png"
+  RelativeFilename: "glow.png"
+ }
+ Texture: 15, "Texture::Map15", "" {
+  Type: "TextureVideoClip"
+  FileName: "absent.png"
+  RelativeFilename: "absent.png"
+ }
+ Texture: 16, "Texture::Map16", "" {
+  Type: "TextureVideoClip"
+  FileName: "mystery.png"
+  RelativeFilename: "mystery.png"
+ }
+ Video: 19, "Video::Loose", "Clip" {
+  Type: "Clip"
+  FileName: "loose.png"
+  RelativeFilename: "loose.png"
+  Content: , "iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAABqklEQVR4nO3YoQ3DMBRFUe/SObplRigpyhKdJzgsDay+Kpm9xPIBl1t+B/32WN7Hle2vZ7Rj+9TW3843RTvfdGkNAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgCEApAeopcH1AKQHSIOrAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMB6APx8yW+vMAXCDEQAAAAAAAAAAAAAAAAAAAIIA0oeYWvrw1AOQPsSkD081AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAxgOQHqCWBtcDkB4gDa4GAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwBAAvsnXSIxN/MhOAAAAAElFTkSuQmCC"
+ }
+}
+Connections: {
+ C: "OO",1,2
+ C: "OO",2,0
+ C: "OO",3,2
+ C: "OO",8,2
+ C: "OP",10,3,"DiffuseColor"
+ C: "OP",11,8,"DiffuseColor"
+ C: "OP",12,3,"NormalMap"
+ C: "OP",13,8,"Roughness"
+ C: "OP",13,8,"Metalness"
+ C: "OP",13,8,"AmbientOcclusion"
+ C: "OP",14,3,"EmissiveColor"
+ C: "OP",15,8,"SpecularColor"
+}

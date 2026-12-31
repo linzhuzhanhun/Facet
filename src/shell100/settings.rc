@@ -1,0 +1,19 @@
+#pragma code_page(65001)
+#include <windows.h>
+103 DIALOGEX 0, 0, 342, 280
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Facet  |  资源管理器缩略图"
+FONT 10, "Microsoft YaHei UI"
+BEGIN
+ LTEXT "当前用户   /   默认关闭   /   不更改双击打开方式", -1, 12, 10, 315, 13
+ LTEXT "文件格式(&F)", -1, 12, 31, 85, 12
+ COMBOBOX 201, 12, 45, 82, 65, CBS_DROPDOWNLIST | WS_TABSTOP
+ LTEXT "预演操作(&M)", -1, 104, 31, 138, 12
+ COMBOBOX 202, 104, 45, 225, 86, CBS_DROPDOWNLIST | WS_TABSTOP
+ EDITTEXT 203, 12, 71, 317, 110, ES_MULTILINE | ES_READONLY | ES_AUTOVSCROLL | WS_VSCROLL | WS_TABSTOP
+ LTEXT "FBX 只读内嵌 PNG / JPEG。外链贴图不读取，显示白模。STL 仅白模。不会卸载原工具。启用期间请保留组件目录。", -1, 12, 188, 317, 36
+ LTEXT "选择只更新预演。应用前还需确认，取消不写入。", -1, 12, 225, 317, 13
+ PUSHBUTTON "刷新(&R)", 204, 12, 249, 58, 19
+ PUSHBUTTON "应用预演…(&A)", 205, 178, 249, 84, 19
+ DEFPUSHBUTTON "关闭", IDCANCEL, 270, 249, 59, 19
+END

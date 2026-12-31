@@ -1,0 +1,179 @@
+; FBX 7.4.0 project file
+FBXHeaderExtension: {
+ FBXHeaderVersion: 1003
+ FBXVersion: 7400
+}
+GlobalSettings: {
+ Properties70: {
+  P: "UpAxis", "int", "Integer", "",1
+  P: "UpAxisSign", "int", "Integer", "",1
+  P: "FrontAxis", "int", "Integer", "",2
+  P: "FrontAxisSign", "int", "Integer", "",1
+  P: "CoordAxis", "int", "Integer", "",0
+  P: "CoordAxisSign", "int", "Integer", "",1
+  P: "UnitScaleFactor", "double", "Number", "",1
+ }
+}
+Objects: {
+ Geometry: 1, "Geometry::House", "Mesh" {
+  Vertices: *30 {
+   a: -90,0,60,90,0,60,90,120,60,0,200,60,-90,120,60,-90,0,-60,90,0,-60,90,120,-60,0,200,-60,-90,120,-60
+  }
+  LayerElementUV: 0 {
+   Version: 101
+   Name: "UV0"
+   MappingInformationType: "ByPolygonVertex"
+   ReferenceInformationType: "IndexToDirect"
+   UV: *10 {
+    a: 0,0,1,0,1,1,0,1,0.5,1
+   }
+   UVIndex: *30 {
+    a: 0,1,2,4,3,3,4,2,1,0,0,1,2,3,0,1,2,3,0,1,2,3,0,1,2,3,0,1,2,3
+   }
+  }
+  LayerElementColor: 0 {
+   Version: 101
+   Name: "Paint"
+   MappingInformationType: "ByVertice"
+   ReferenceInformationType: "Direct"
+   Colors: *40 {
+    a: 1,0,0,1,0,1,0,1,0,0,1,0.3,1,1,0,1,1,0,1,0.5,1,0,0,1,0,1,0,1,0,0,1,0.3,1,1,0,1,1,0,1,0.5
+   }
+  }
+  Layer: 0 {
+   Version: 100
+   LayerElement: {
+    Type: "LayerElementUV"
+    TypedIndex: 0
+   }
+   LayerElement: {
+    Type: "LayerElementColor"
+    TypedIndex: 0
+   }
+  }
+  PolygonVertexIndex: *30 {
+   a: 0,1,2,3,-5,9,8,7,6,-6,0,5,6,-2,1,6,7,-3,2,7,8,-4,3,8,9,-5,4,9,5,-1
+  }
+ }
+ Model: 2, "Model::House", "Mesh" {
+  Version: 232
+ }
+ Material: 3, "Material::Clay", "" {
+  Properties70: {
+   P: "DiffuseColor", "Color", "", "A",1,1,1
+  }
+  ShadingModel: "phong"
+ }
+ Texture: 5, "Texture::Mystery", "" {
+  Type: "TextureVideoClip"
+  FileName: "missing.png"
+  RelativeFilename: "missing.png"
+ }
+ Texture: 4, "Texture::Test", "" {
+  Type: "TextureVideoClip"
+  FileName: "tiles.png"
+  RelativeFilename: "tiles.png"
+ }
+ Model: 30, "Model::Root", "LimbNode" {
+  Version: 232
+  Properties70: {
+   P: "Lcl Translation", "Lcl Translation", "", "A",0,0,0
+   P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+  }
+ }
+ NodeAttribute: 32, "NodeAttribute::Root", "LimbNode" {
+  TypeFlags: "Skeleton"
+ }
+ Deformer: 34, "SubDeformer::Root", "Cluster" {
+  Version: 100
+  Indexes: *4 {
+   a: 0,1,5,6
+  }
+  Weights: *4 {
+   a: 1,1,1,1
+  }
+  Transform: *16 {
+   a: 1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1
+  }
+  TransformLink: *16 {
+   a: 1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1
+  }
+ }
+ Model: 31, "Model::Tip", "LimbNode" {
+  Version: 232
+  Properties70: {
+   P: "Lcl Translation", "Lcl Translation", "", "A",0,100,0
+   P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+  }
+ }
+ NodeAttribute: 33, "NodeAttribute::Tip", "LimbNode" {
+  TypeFlags: "Skeleton"
+ }
+ Deformer: 35, "SubDeformer::Tip", "Cluster" {
+  Version: 100
+  Indexes: *6 {
+   a: 2,3,4,7,8,9
+  }
+  Weights: *6 {
+   a: 1,1,1,1,1,1
+  }
+  Transform: *16 {
+   a: 1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1
+  }
+  TransformLink: *16 {
+   a: 1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1
+  }
+ }
+ Deformer: 36, "Deformer::Skin", "Skin" {
+  Version: 101
+ }
+ AnimationStack: 40, "AnimStack::Tilt", "" {
+  Properties70: {
+   P: "LocalStart", "KTime", "Time", "",0
+   P: "LocalStop", "KTime", "Time", "",46186158000
+  }
+ }
+ AnimationLayer: 41, "AnimLayer::Base", "" {
+ }
+ AnimationCurveNode: 42, "AnimCurveNode::R", "" {
+  Properties70: {
+   P: "d|Z", "Number", "", "A",0
+  }
+ }
+ AnimationCurve: 43, "AnimCurve::Roll", "" {
+  KeyTime: *2 {
+   a: 0,46186158000
+  }
+  KeyValueFloat: *2 {
+   a: 0,15
+  }
+  KeyAttrFlags: *1 {
+   a: 4
+  }
+  KeyAttrDataFloat: *4 {
+   a: 0,0,0,0
+  }
+  KeyAttrRefCount: *1 {
+   a: 2
+  }
+ }
+}
+Connections: {
+ C: "OO",30,0
+ C: "OO",32,30
+ C: "OO",34,36
+ C: "OO",30,34
+ C: "OO",31,30
+ C: "OO",33,31
+ C: "OO",35,36
+ C: "OO",31,35
+ C: "OO",36,1
+ C: "OO",41,40
+ C: "OO",42,41
+ C: "OP",42,31,"Lcl Rotation"
+ C: "OP",43,42,"d|Z"
+ C: "OO",1,2
+ C: "OO",2,0
+ C: "OO",3,2
+ C: "OP",4,3,"DiffuseColor"
+}
